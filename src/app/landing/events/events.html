@@ -1,0 +1,21 @@
+<section id="eventos" data-section tabindex="-1" aria-labelledby="events-title" class="events-section section">
+  <div class="container">
+    <div class="events-heading">
+      <div>
+        <span class="kicker">Clientes y eventos</span>
+        <h2 id="events-title" class="display-heading">La experiencia se vive en cada estación</h2>
+      </div>
+      <p class="section-intro">Activaciones, estaciones y momentos que construyen la comunidad LIQUI MOLY Service Station.</p>
+    </div>
+  </div>
+  <div class="events-reel" aria-label="Galería de clientes y eventos">
+    <div class="events-track">
+      @for (photo of photos; track $index) {
+        <figure class="event-card"><img [src]="photo.src" [alt]="photo.alt" loading="lazy"></figure>
+      }
+      @for (photo of photos; track 'duplicate-' + $index) {
+        <figure class="event-card" aria-hidden="true"><img [src]="photo.src" alt="" loading="lazy"></figure>
+      }
+    </div>
+  </div>
+</section>

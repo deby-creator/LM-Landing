@@ -30,9 +30,12 @@
     </div>
   }
   @if (flotillasOpen()) {
-    <div class="billing-modal flotillas-modal" role="presentation" (click)="closeFlotillasModal()">
-      <section class="billing-dialog flotillas-dialog" role="dialog" aria-modal="true" aria-labelledby="flotillas-title" (click)="$event.stopPropagation()">
-        <button class="billing-close" type="button" (click)="closeFlotillasModal()" aria-label="Cerrar">×</button>
+    <div class="billing-modal flotillas-modal" [class.is-fullscreen]="flotillasFullscreen()" role="presentation" (click)="closeFlotillasModal()">
+      <section class="billing-dialog flotillas-dialog" [class.is-fullscreen]="flotillasFullscreen()" role="dialog" aria-modal="true" aria-labelledby="flotillas-title" (click)="$event.stopPropagation()">
+        <div class="flotillas-controls">
+          <button class="flotillas-view-toggle" type="button" (click)="toggleFlotillasFullscreen()" [attr.aria-label]="flotillasFullscreen() ? 'Volver a vista modal' : 'Ver en pantalla completa'" [attr.title]="flotillasFullscreen() ? 'Volver a vista modal' : 'Ver en pantalla completa'"><span aria-hidden="true">{{ flotillasFullscreen() ? '↙' : '⛶' }}</span>{{ flotillasFullscreen() ? 'Vista modal' : 'Pantalla completa' }}</button>
+          <button class="billing-close" type="button" (click)="closeFlotillasModal()" aria-label="Volver a la landing" title="Volver a la landing">×</button>
+        </div>
         <span class="billing-kicker">Flotillas</span>
         <h2 id="flotillas-title">Beneficios para tu flotilla</h2>
         <nav class="flotillas-breadcrumbs" aria-label="Seleccionar estación">

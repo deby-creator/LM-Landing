@@ -6,7 +6,6 @@
 .hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; min-height: clamp(750px, 95svh, 980px); }
 .hero-heading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 95px 0 110px; }
 .hero-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .15em; color: #e0e7ef; display: flex; align-items: center; gap: 12px; }
-.hero-eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--red); }
 h1 { font-family: var(--display); text-transform: uppercase; font-weight: 700; font-size: clamp(62px, 9.8vw, 156px); line-height: .88; letter-spacing: -.028em; margin: 25px 0 0; max-width: 1320px; text-shadow: 0 3px 32px #00132e55; }
 h1 span { display: block; }
 h1 span:first-child { color: #f7f7f7; }

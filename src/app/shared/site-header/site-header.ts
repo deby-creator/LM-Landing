@@ -15,6 +15,7 @@ export class SiteHeader {
   readonly menuOpen = signal(false);
   readonly billingOpen = signal(false);
   readonly flotillasOpen = signal(false);
+  readonly flotillasFullscreen = signal(false);
   readonly selectedFlotilla = signal<'palomar' | 'santa-lucia'>('palomar');
   get flotillaContent() {
     return this.selectedFlotilla() === 'palomar'
@@ -42,10 +43,16 @@ export class SiteHeader {
   openFlotillasModal(): void {
     this.menuOpen.set(false);
     this.selectedFlotilla.set('palomar');
+    this.flotillasFullscreen.set(false);
     this.flotillasOpen.set(true);
   }
 
-  closeFlotillasModal(): void { this.flotillasOpen.set(false); }
+  toggleFlotillasFullscreen(): void { this.flotillasFullscreen.update(fullscreen => !fullscreen); }
+
+  closeFlotillasModal(): void {
+    this.flotillasOpen.set(false);
+    this.flotillasFullscreen.set(false);
+  }
 
   submitFleetInquiry(event: SubmitEvent): void {
     event.preventDefault();

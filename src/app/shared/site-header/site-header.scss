@@ -29,6 +29,19 @@ nav a.header-cta { background: var(--red); color: white; padding: 14px 22px; bor
 .billing-options a:hover { border-color: var(--red); background: #e3061318; transform: translateX(3px); }
 .billing-options span { color: #f66d79; font-size: 23px; }
 .flotillas-dialog { width: min(100%, 960px); padding: 24px; }
+.flotillas-controls { position: absolute; z-index: 2; top: 13px; right: 58px; display: flex; align-items: center; gap: 8px; }
+.flotillas-controls .billing-close { position: static; }
+.flotillas-view-toggle { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 7px 11px; border: 1px solid #ffffff28; border-radius: 3px; background: #111d2b; color: #dce7f3; cursor: pointer; font: 600 12px var(--body); }
+.flotillas-view-toggle:hover { border-color: #5a8fca; color: white; background: #173453; }
+.flotillas-view-toggle span { font-size: 17px; line-height: 1; }
+.flotillas-modal.is-fullscreen { padding: 0; }
+.flotillas-dialog.is-fullscreen { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: 100dvh; overflow-y: auto; padding: 32px clamp(18px, 4vw, 64px) 24px; border: 0; border-radius: 0; }
+.flotillas-dialog.is-fullscreen .flotillas-document { width: min(100%, 1280px); max-height: none; min-height: 0; margin: 0 auto; overflow: visible; }
+.flotillas-dialog.is-fullscreen > .billing-kicker,
+.flotillas-dialog.is-fullscreen > h2,
+.flotillas-dialog.is-fullscreen > .flotillas-breadcrumbs { width: min(100%, 1280px); margin-left: auto; margin-right: auto; }
+.flotillas-dialog.is-fullscreen > h2 { margin-top: 10px; }
+.flotillas-dialog.is-fullscreen > .flotillas-breadcrumbs { margin-top: 14px; margin-bottom: 18px; }
 .flotillas-breadcrumbs { display: inline-flex; align-items: center; gap: 4px; margin: 16px 0 20px; padding: 4px; border: 1px solid #ffffff20; border-radius: 5px; background: #080e18; color: #53647a; }
 .flotillas-breadcrumbs button { min-height: 36px; padding: 8px 16px; border: 0; border-radius: 3px; background: transparent; color: #9eacc0; cursor: pointer; font: 600 13px var(--body); transition: color .2s,background .2s,box-shadow .2s; }
 .flotillas-breadcrumbs button.is-selected { border-radius: 0; border-bottom: 2px solid var(--red); background: transparent; color: white; }
@@ -93,5 +106,6 @@ nav a.header-cta { background: var(--red); color: white; padding: 14px 22px; bor
   .billing-button { width: 100%; min-height: 48px; padding: 10px 8px; font-size: 14px; text-align: center; }
 }
 @media (max-width: 600px) { .billing-dialog { padding: 34px 24px 26px; } .billing-dialog h2 { font-size: 32px; } }
+@media (max-width: 600px) { .flotillas-controls { right: 50px; } .flotillas-view-toggle { min-height: 34px; padding-inline: 8px; font-size: 11px; } .flotillas-dialog.is-fullscreen { padding: 30px 10px 12px; } }
 @media (max-width: 600px) { .flotillas-dialog { padding: 28px 14px 14px; } .flotillas-document { min-height: 55vh; max-height: 62vh; } .fleet-cover { min-height: 205px; padding: 14px; } .fleet-brand img { width: 150px; } .fleet-brand span { font-size: 8px; } .fleet-cover-copy { margin-top: 22px; } .fleet-cover-copy h3 { font-size: 40px; } .flotillas-breadcrumbs { margin: 14px 0 18px; } .flotillas-breadcrumbs button { padding-inline: 11px; font-size: 12px; } .fleet-promise { padding: 12px 14px; } .fleet-promise strong { font-size: 16px; } .fleet-benefit-grid { padding: 8px 10px; } .fleet-benefit { gap: 8px; padding: 12px 8px; } .fleet-benefit-icon { width: 23px; height: 23px; flex-basis: 23px; } .fleet-benefit h4 { font-size: 13px; } .fleet-benefit ul { font-size: 10px; } .fleet-footnote { padding-inline: 16px; } .fleet-contact { padding: 22px 16px; } .fleet-contact-layout { grid-template-columns: 1fr; gap: 18px; } .fleet-contact-form { gap: 10px; } }
 @media (max-width: 380px) { .brand-logo { width: 170px; } }

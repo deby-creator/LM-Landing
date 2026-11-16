@@ -8,6 +8,10 @@
     ],
     "links": [
       {
+        "label": "Marca",
+        "target": "respaldo"
+      },
+      {
         "label": "Nosotros",
         "target": "quienes"
       },
@@ -22,6 +26,10 @@
       {
         "label": "Video",
         "target": "video"
+      },
+      {
+        "label": "Clientes y eventos",
+        "target": "eventos"
       },
       {
         "label": "Contacto",
@@ -39,7 +47,7 @@
       "La nueva era",
       "de las gasolineras"
     ],
-    "tagline": "Hecho por gasolineros para gasolineros.",
+    "tagline": "Hecho por gasolineros para gasolineros",
     "description": "Esta versión evoluciona la landing a una experiencia más dinámica: una portada comercial breve y, después, vistas independientes dentro de la misma pantalla, con retorno inmediato al inicio.",
     "actions": [
       {
@@ -139,13 +147,13 @@
       "back": "← Volver al inicio",
       "label": "Respaldo de marca",
       "kicker": "Marca y prestigio",
-      "title": "La credibilidad de la marca se vuelve argumento comercial.",
-      "lead": "Antes de hablar del modelo, conviene abrir con el respaldo que existe detrás: presencia internacional, trayectoria en México y liderazgo en Alemania.",
+      "title": "Nuestra exigencia: la excelencia.",
+      "lead": "Una marca, ¡soluciones para todo!",
       "features": [
         {
           "marker": "✓",
           "title": "Presencia internacional",
-          "description": "Se comunica una red global con presencia en más de 160 países."
+          "description": "Red global con presencia en más de 160 países."
         },
         {
           "marker": "✓",
@@ -169,7 +177,7 @@
         "MotoGP"
       ],
       "transition": {
-        "title": "Después del respaldo, el siguiente paso natural es explicar quiénes son.",
+        "title": "Después del respaldo, el siguiente paso natural es explicar quiénes son",
         "description": "Esta navegación favorece que el visitante entienda primero el peso de la marca y después el valor del modelo.",
         "action": {
           "label": "Ir a Quiénes somos →",
@@ -204,7 +212,7 @@
       "back": "← Volver al inicio",
       "label": "Quiénes somos",
       "kicker": "Quiénes somos",
-      "title": "La marca que impulsa a los mejores, ahora trabaja para tu estación.",
+      "title": "La marca que impulsa a los mejores, ahora trabaja para tu estación",
       "lead": "Esta pantalla debe contar, en pocos segundos, qué representa LIQUI MOLY Service Station y por qué es relevante para una estación de servicio en México.",
       "features": [],
       "pillars": [
@@ -224,7 +232,7 @@
       "benefits": [],
       "tags": [],
       "transition": {
-        "title": "Una vez entendido el “quiénes somos”, debe aparecer el “qué es”.",
+        "title": "Una vez entendido el “quiénes somos”, debe aparecer el “qué es”",
         "description": "La conversación avanza de la identidad al modelo sin hacer que la página se sienta interminable.",
         "action": {
           "label": "Ver qué es Service Station →",
@@ -233,7 +241,7 @@
       },
       "aside": {
         "label": "Lectura rápida",
-        "title": "Una propuesta que combina marca, operación y tecnología.",
+        "title": "Una propuesta que combina marca, operación y tecnología",
         "description": "Esta vista ayuda a que el usuario entienda el concepto sin tener que descifrar varios bloques apilados dentro de una sola landing lineal.",
         "metrics": [],
         "tags": [],
@@ -246,7 +254,7 @@
       "back": "← Volver al inicio",
       "label": "Qué es Service Station",
       "kicker": "Modelo de licenciamiento",
-      "title": "Un modelo pensado para operar mejor, vender mejor y fidelizar mejor.",
+      "title": "Un modelo pensado para operar mejor, vender mejor y fidelizar mejor",
       "lead": "Aquí la explicación gana claridad al ocupar su propia “pantalla”. El visitante ya no ve un párrafo aislado dentro de una landing larga, sino una vista dedicada a entender el producto.",
       "features": [
         {
@@ -269,7 +277,7 @@
       "benefits": [],
       "tags": [],
       "transition": {
-        "title": "Esta vista conduce naturalmente a beneficios.",
+        "title": "Esta vista conduce naturalmente a beneficios",
         "description": "Después de explicar el modelo, la siguiente pantalla muestra sus resultados concretos para la operación.",
         "action": {
           "label": "Ver beneficios →",
@@ -295,7 +303,7 @@
       "back": "← Volver al inicio",
       "label": "Beneficios",
       "kicker": "Beneficios",
-      "title": "Cuatro palancas para hacer más fuerte tu operación.",
+      "title": "Cuatro palancas para hacer más fuerte tu operación",
       "lead": "Esta pantalla concentra únicamente los beneficios para que el usuario no los pierda entre otros mensajes. La lectura mejora porque cada beneficio tiene su propio bloque y jerarquía.",
       "features": [],
       "pillars": [],
@@ -323,7 +331,7 @@
       ],
       "tags": [],
       "transition": {
-        "title": "Cuando el beneficio ya quedó claro, el video se vuelve el refuerzo ideal.",
+        "title": "Cuando el beneficio ya quedó claro, el video se vuelve el refuerzo ideal",
         "description": "La vista siguiente puede usarse para insertar el video comercial real o un demo con el mismo sistema de navegación.",
         "action": {
           "label": "Ir al video →",
@@ -337,7 +345,7 @@
       "back": "← Volver al inicio",
       "label": "Video",
       "kicker": "Contenido audiovisual",
-      "title": "Una pantalla dedicada al video comercial.",
+      "title": "Una pantalla dedicada al video comercial",
       "lead": "En vez de dejar el video enterrado en medio del scroll, esta propuesta lo lleva a una vista específica. Aquí se puede insertar el video real, un reel comercial o un demo del producto.",
       "features": [
         {
@@ -360,7 +368,7 @@
       "benefits": [],
       "tags": [],
       "transition": {
-        "title": "El siguiente paso es la conversión.",
+        "title": "El siguiente paso es la conversión",
         "description": "La vista final debe pedir la acción deseada con un mensaje claro y sin distracciones.",
         "action": {
           "label": "Ir a Quiero unirme →",
@@ -382,7 +390,7 @@
       "back": "← Volver al inicio",
       "label": "Quiero unirme",
       "kicker": "Llamada a la acción final",
-      "title": "Haz que tu estación forme parte de la nueva era.",
+      "title": "Haz que tu estación forme parte de la nueva era",
       "lead": "La conversión tiene su propio espacio para evitar que se diluya al final de un scroll largo. En la versión productiva aquí convendría integrar formulario, WhatsApp, datos de contacto y un botón directo de solicitud.",
       "features": [],
       "pillars": [
@@ -402,7 +410,7 @@
       "benefits": [],
       "tags": [],
       "transition": {
-        "title": "Esta es la última pantalla del flujo.",
+        "title": "Esta es la última pantalla del flujo",
         "description": "El objetivo aquí es convertir, no seguir explicando. Por eso la sección se siente más simple, más directa y más enfocada.",
         "action": {
           "label": "Volver al inicio",

@@ -3,7 +3,7 @@
     <lm-section-bar [section]="content" />
     <div class="contact-layout">
     <div class="contact-statement"><h2 id="contact-title">{{ content.title }}</h2></div>
-    <form class="contact-form" aria-labelledby="form-title" (submit)="preventUnconfiguredSubmit($event)">
+    <form id="formulario" class="contact-form" aria-labelledby="form-title" (submit)="preventUnconfiguredSubmit($event)">
       <div class="form-heading"><h3 id="form-title">{{ content.pillars[0].title }}</h3></div>
       <div class="form-fields">
         <div class="form-field form-field--wide"><label for="contact-name">Nombre</label><input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>

@@ -8,7 +8,7 @@
 .about-visual::after { content: ''; position: absolute; right: -75px; top: 50%; width: 75px; height: 1px; background: linear-gradient(90deg,var(--red),transparent); }
 .about-photo { aspect-ratio: 1.22; position: relative; overflow: hidden; clip-path: polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); background: #003d7d; }
 .about-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg,#06162a9c,transparent 31%); pointer-events: none; }
-.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 65% center; transition: transform .7s; }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .7s; }
 .about-photo:hover img { transform: scale(1.025); }
 .photo-corner { position: absolute; right: 0; bottom: 0; width: 65px; height: 5px; background: var(--red); z-index: 2; }
 .photo-label { position: absolute; z-index: 2; left: 20px; top: 20px; display: flex; align-items: center; gap: 14px; padding: 9px 12px; border: 1px solid #ffffff5c; background: #07182bbd; backdrop-filter: blur(8px); color: white; font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }

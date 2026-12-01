@@ -56,7 +56,7 @@
       },
       {
         "label": "Quiero unirme a la red",
-        "target": "contacto"
+        "target": "formulario"
       }
     ],
     "metrics": [
@@ -112,7 +112,7 @@
       },
       {
         "number": "03",
-        "title": "Qué es Service Station",
+        "title": "¿Qué es Service Station?",
         "description": "El modelo de licenciamiento explicado de manera clara.",
         "label": "Abrir sección →",
         "target": "service"
@@ -158,12 +158,12 @@
         {
           "marker": "✓",
           "title": "Trayectoria consolidada",
-          "description": "La permanencia en el mercado mexicano ayuda a reducir fricción y generar confianza."
+          "description": "Más de 20 años en México: una marca que tus clientes ya conocen y en la que confían."
         },
         {
           "marker": "✓",
-          "title": "Asociación con alto desempeño",
-          "description": "La marca se vincula con referentes como DTM, WRC, F1, NBA y MotoGP."
+          "title": "ADN de competencia",
+          "description": "Presentes en el motorsport internacional, donde cada décima de segundo cuenta."
         }
       ],
       "pillars": [],
@@ -252,7 +252,7 @@
     "service": {
       "id": "service",
       "back": "← Volver al inicio",
-      "label": "Qué es Service Station",
+      "label": "¿Qué es Service Station?",
       "kicker": "Modelo de licenciamiento",
       "title": "Un modelo pensado para operar mejor, vender mejor y fidelizar mejor",
       "lead": "Aquí la explicación gana claridad al ocupar su propia “pantalla”. El visitante ya no ve un párrafo aislado dentro de una landing larga, sino una vista dedicada a entender el producto.",
@@ -311,7 +311,7 @@
         {
           "number": "01",
           "title": "Inteligencia de compra de combustible",
-          "description": "Compara, elige y maximiza margen en cada pipa."
+          "description": "Las mejores condiciones de suministro."
         },
         {
           "number": "02",
